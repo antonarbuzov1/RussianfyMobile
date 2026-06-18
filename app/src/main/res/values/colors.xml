@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_gray">#2E2E2E</color>
+    <color name="purple">#5D009E</color>
+    <color name="gray">#666666</color>
+    <color name="light_gray">#787878</color>
+    <color name="pink">#E485FF</color>
+    <color name="light_blue">#00FBDF</color>
+    <color name="red">#FF0000</color>
+    <color name="green">#1AFF00</color>
+    <color name="yellow">#FFF200</color>
+    <color name="blue">#0019BC</color>
+    <color name="orange">#FF9A02</color>
+    <color name="test">#FF0840</color>
+
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">RussianFay</string>
+    <string name="stop">stop</string>
+    <string name="cancel">cancel</string>
+    <string name="start">start</string>
+    <string name="duration">duration</string>
+    <string name="artist">artist</string>
+    <string name="namemusic">namemusic</string>
+    <string name="russianfay">RussianFay</string>
+</resources>
